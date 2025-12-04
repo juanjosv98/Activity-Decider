@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# Node / build artifacts (if you ever add tooling)
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+
+# Misc
+*.log

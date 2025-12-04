@@ -1,0 +1,93 @@
+.main-flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 3em;
+}
+
+#activities-list {
+    flex: 1;
+    margin-left: 3em;
+    min-width: 220px;
+    display: none;
+}
+
+#activities-list.visible {
+    display: block;
+}
+
+#activities-ul,
+#results-ul,
+#rooms-ul,
+#current-participants {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+#activities-ul li,
+#results-ul li,
+#rooms-ul li,
+#current-participants li {
+    margin-bottom: 0.4em;
+}
+
+button {
+    margin: 0.5em 0.5em 0.5em 0;
+    padding: 0.5em 1.2em;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.form-square {
+    width: 320px;
+    height: 320px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    background: #f9f9f9;
+    padding: 1em 1.5em; /* Reduced vertical padding */
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+.current-room-square {
+    width: 320px;
+    min-height: 180px;
+    border: 2px solid #8ecae6;
+    border-radius: 12px;
+    background: #e0f7fa;
+    padding: 1em 1.5em;
+    margin-bottom: 2em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+}
+
+input {
+    display: block;
+    margin-bottom: 0.8em;
+    padding: 0.4em;
+    width: 95%;
+    font-size: 1em;
+}
+
+.room-list-header {
+    display: flex;
+    align-items: center;
+    margin: 0 0 1em 0;
+    gap: 1em;
+}
+
+.room-list-header h3 {
+    margin: 0;
+}
+
+/* Ensure these start hidden (they were inline before) */
+
+#current-room {
+    display: none;
+}
+
+#voting-results {
+    margin-top: 2em;
+    display: none;
+}

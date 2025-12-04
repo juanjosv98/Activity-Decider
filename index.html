@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Activity Decider</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<h1>Activity Decider</h1>
+
+<div class="main-flex">
+
+  <div id="room-form" class="form-square">
+    <input id="nickname" placeholder="Enter nickname">
+    <input id="room-id" placeholder="Enter room ID">
+    <button id="create-room-confirm">Create Room</button>
+    <button id="join-room-confirm">Join Room</button>
+  </div>
+
+  <div id="activities-list">
+    <h3>Activities</h3>
+    <ul id="activities-ul"></ul>
+  </div>
+
+  <div id="voting-results">
+    <h3>Voting Results</h3>
+    <ul id="results-ul"></ul>
+  </div>
+
+</div>
+
+<div id="current-room" class="current-room-square">
+  <h3>Current Room</h3>
+  <p><strong>Room:</strong> <span id="current-room-id"></span></p>
+  <p><strong>Your Name:</strong> <span id="current-nickname"></span></p>
+  <p><strong>Participants:</strong></p>
+  <ul id="current-participants"></ul>
+  <button id="show-activities-btn">Start Activity Finder</button>
+</div>
+
+<div>
+  <div class="room-list-header">
+    <h3>Available Rooms</h3>
+    <button id="refresh-rooms-btn">Refresh Rooms</button>
+  </div>
+  <ul id="rooms-ul"></ul>
+</div>
+
+  <!-- Button to delete the room, ftm just for testing purposes -->
+  <button id="clear-rooms-btn">Clear All Rooms</button>
+
+</body>
+</html>
